@@ -1,0 +1,169 @@
+{
+ "updated": "2026-12-13T01:20:14+00:00",
+ "since": "2026-11-22",
+ "downloads": 113,
+ "by_platform": {
+  "Linux": 53,
+  "Windows": 36,
+  "macOS": 24
+ },
+ "by_version": {
+  "1.2.3": 12,
+  "1.2.2": 14,
+  "1.2.0": 35,
+  "1.1.1": 12,
+  "1.1.0": 3,
+  "1.0.0": 22,
+  "unknown": 15
+ },
+ "by_file": {
+  "MJSNet-linux-aarch64.tar.gz": 6,
+  "MJSNet-linux-x86_64.tar.gz": 6,
+  "MJSNet-macOS-arm64.dmg": 8,
+  "MJSNet-macOS-x86_64.dmg": 6,
+  "MJSNet-Setup-arm64.exe": 6,
+  "MJSNet-Setup-x64.exe": 7,
+  "MJSNet-windows-arm64-portable.zip": 5,
+  "MJSNet-windows-x64-portable.zip": 6,
+  "mjsnet.el10.aarch64.rpm": 5,
+  "mjsnet.el10.x86_64.rpm": 6,
+  "mjsnet.ubuntu.amd64.deb": 5,
+  "mjsnet.ubuntu.arm64.deb": 5,
+  "OmniNet-linux-aarch64.tar.gz": 3,
+  "OmniNet-linux-x86_64.tar.gz": 3,
+  "OmniNet-macOS-arm64.dmg": 6,
+  "OmniNet-macOS-x86_64.dmg": 4,
+  "OmniNet-Setup-arm64.exe": 2,
+  "OmniNet-Setup-x64.exe": 5,
+  "OmniNet-windows-arm64-portable.zip": 2,
+  "OmniNet-windows-x64-portable.zip": 3,
+  "omninet.el10.aarch64.rpm": 3,
+  "omninet.el10.x86_64.rpm": 3,
+  "omninet.ubuntu.amd64.deb": 5,
+  "omninet.ubuntu.arm64.deb": 3
+ },
+ "update_checks": 70,
+ "update_checks_by_file": {
+  "update-linux-aarch64-deb.json": 6,
+  "update-linux-aarch64.json": 9,
+  "update-linux-x86_64-deb.json": 7,
+  "update-linux-x86_64.json": 9,
+  "update-macos-arm64.json": 14,
+  "update-macos-x86_64.json": 8,
+  "update-windows-arm64.json": 7,
+  "update-windows-x64.json": 10
+ },
+ "note": "downloads = installers and packages downloaded from the downloads page (not installs from the dnf/apt repositories); update_checks = times an installed copy checked for updates",
+ "history": [
+  {
+   "date": "2026-11-22",
+   "downloads": 25,
+   "update_checks": 17
+  },
+  {
+   "date": "2026-11-23",
+   "downloads": 25,
+   "update_checks": 17
+  },
+  {
+   "date": "2026-11-24",
+   "downloads": 25,
+   "update_checks": 18
+  },
+  {
+   "date": "2026-11-25",
+   "downloads": 77,
+   "update_checks": 49
+  },
+  {
+   "date": "2026-11-26",
+   "downloads": 103,
+   "update_checks": 57
+  },
+  {
+   "date": "2026-11-27",
+   "downloads": 103,
+   "update_checks": 57
+  },
+  {
+   "date": "2026-11-28",
+   "downloads": 103,
+   "update_checks": 58
+  },
+  {
+   "date": "2026-11-29",
+   "downloads": 103,
+   "update_checks": 58
+  },
+  {
+   "date": "2026-11-30",
+   "downloads": 112,
+   "update_checks": 68
+  },
+  {
+   "date": "2026-12-01",
+   "downloads": 112,
+   "update_checks": 68
+  },
+  {
+   "date": "2026-12-02",
+   "downloads": 112,
+   "update_checks": 68
+  },
+  {
+   "date": "2026-12-03",
+   "downloads": 112,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-04",
+   "downloads": 112,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-05",
+   "downloads": 112,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-06",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-07",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-08",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-09",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-10",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-11",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-12",
+   "downloads": 113,
+   "update_checks": 70
+  },
+  {
+   "date": "2026-12-13",
+   "downloads": 113,
+   "update_checks": 70
+  }
+ ]
+}
